@@ -1,2 +1,2 @@
 slither-analyzer==0.11.6
-certora-cli==8.21.0
+certora-cli==8.22.0
